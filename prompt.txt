@@ -1,0 +1,24 @@
+PROMPT UTILIZADO — Proyecto Dynamis (Laboratorio de Agentes IA)
+================================================================
+
+Actúa como un desarrollador Front-End Senior y Diseñador UI/UX experto.
+Generar código completo, funcional y de producción para un proyecto web de dos archivos:
+index.html y landing.html.
+
+Stack: HTML5, JavaScript puro (Vanilla JS), Tailwind CSS vía CDN.
+
+Archivo 1 — index.html (Portada de Acceso):
+- Fondo oscuro slate-900 con gradientes púrpura/azul
+- Glassmorphism en contenedor principal
+- Título: "Laboratorio de Agentes IA - Dynamis"
+- Tres tarjetas amplias con animaciones hover
+- Tarjeta 1 → prompt.txt
+- Tarjeta 2 → landing.html (badge del modelo IA)
+- Tarjeta 3 → deshabilitada, "Próximamente"
+
+Archivo 2 — landing.html (Landing SaaS Dynamis):
+- Mobile First, responsiva
+- Nav fijo con "Volver a la Portada"
+- Hero, Sobre Nosotros, Servicios, Testimonios, Contacto, Footer
+- Widget fetch a Frankfurter API (USD → EUR, GBP, JPY)
+- Formulario con validación HTML5 nativa
